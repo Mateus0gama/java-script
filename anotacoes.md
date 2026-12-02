@@ -45,7 +45,10 @@ varivável.tolocaleString('pt-br', {style: 'currency', currency: 'MOEDA DESEJADA
 <strong>Templet String - Usado para simplificar a manipulação de texto ao permitir expressões embutidas diretamente no código, eliminando a necessidade de concatenação com o operador.</strong>
 
 Aula 08
-Operadores Parte - 1
+Operadores Parte - 1 + = Soma
+_ = Subtração
+/ = Divisão
+_ = Mutiplicação
 
 Aula 09
 Operadores Parte - 2
