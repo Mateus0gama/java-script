@@ -17,3 +17,10 @@ Aula 06
 Variáveis e Tipo primitivos de dados
 
 Aula 07
+Tratamento de dados
+
+Aula 08
+Operadores Parte - 1
+
+Aula 09
+Operadores Parte - 2
