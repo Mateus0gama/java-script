@@ -30,8 +30,17 @@ var n1 = Number.parseInt(window.prompt("Digite o primeiro número:"));
 2 - Podemos mudar o tipo da variável quando iremos fazer a soma ou a manipulação dos dados;
 
 Tratamento Number - String:
-String(n) - Transformando a variável em uma String
-n.toString() - Transformando a variável em uma String
+String(variável) - Transformando a variável em uma String
+variável.toString() - Transformando a variável em uma String
+
+Formatação Strings:
+variável.length - Podemos descobrir quantos caracteres a string possui
+variável.toUpperCase() - Colocamos todas as letras maiúscula dentro da string
+variável.toLowerCase() - Colocamos todas as letras minúsculas dentro da string
+
+Formatação de Numbers:
+variável.toFixed(QTD casa decimal) - Para podermos decidir quantas casas decimais exibir
+varivável.tolocaleString('pt-br', {style: 'currency', currency: 'MOEDA DESEJADA'}) - Para exibirmos formatações padrões de acordo com a região.
 
 <strong>Templet String - Usado para simplificar a manipulação de texto ao permitir expressões embutidas diretamente no código, eliminando a necessidade de concatenação com o operador.</strong>
 
