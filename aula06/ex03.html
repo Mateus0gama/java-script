@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu primeiro programa..</title>
+    <style>
+      /* Parte Desenvolvida em CSS*/
+      body {
+        background-color: rgb(39, 39, 103);
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      h1 {
+        color: yellow;
+      }
+      p {
+        color: aquamarine;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Parte desenolvida em HTML-->
+    <h1>Olá mundo!</h1>
+    <p>Já me livrei da maldição sobre programação digitando "Olá, mundo!"</p>
+    <p>Bem-vindo</p>
+
+    <script>
+      //Parte desenvolvida em JavaScript
+      var n1 = Number.parseInt(window.prompt("Digite o primeiro número:")); //Recebemos o número como String
+      var n2 = Number.parseInt(window.prompt("Digite o segundo número:")); //Recebemos o número como String
+      var soma = n1 + n2;
+      //Se Faz necessário definirmos o tipo da variável em JS.
+      //(number + number) é para adiação
+      //(string + string) é para concatenação
+      //var soma = n1 + n2;  Quando não definimos o tipo da variável se é number ou string, o JS entende que é uma string e concatena os valores guardados dentro da variável,
+      // por isso é necessário definir o tipo da variável com parseInt() ou parseFloat() para que o JS entenda que é um número e faça a soma.
+      window.alert("A soma dos números é: " + soma);
+    </script>
+  </body>
+</html>
